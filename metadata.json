@@ -1,0 +1,8 @@
+{
+  "name": "Nexus Staff Management",
+  "description": "Professional owner dashboard for staff applications, bot-led training, and server analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
